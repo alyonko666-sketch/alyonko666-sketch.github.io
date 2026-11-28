@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.alyonko666_sketch.twa",
+        "sha256_cert_fingerprints": ["A8:9B:43:8D:58:D8:CC:99:FE:C2:45:05:D9:E4:10:56:EC:5C:E1:57:CE:07:C6:6F:49:4A:54:59:FB:C0:B8:F3"]
+      }
+    }]
